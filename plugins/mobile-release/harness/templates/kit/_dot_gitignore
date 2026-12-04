@@ -1,0 +1,4 @@
+node_modules/
+site/
+plugins/*/issues/_staging/
+.env

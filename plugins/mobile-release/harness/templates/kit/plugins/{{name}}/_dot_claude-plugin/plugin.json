@@ -1,0 +1,6 @@
+{
+  "name": "{{name}}",
+  "version": "0.1.0",
+  "description": "{{title}}: skills, known issues and a release harness.",
+  "keywords": ["release"]
+}

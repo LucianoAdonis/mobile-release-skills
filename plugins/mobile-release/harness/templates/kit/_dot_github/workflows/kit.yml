@@ -1,0 +1,11 @@
+name: kit
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node plugins/{{name}}/harness/mrel.mjs check
+      - run: node plugins/{{name}}/harness/mrel.mjs build --out site

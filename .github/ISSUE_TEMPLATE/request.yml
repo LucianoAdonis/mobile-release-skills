@@ -1,0 +1,25 @@
+name: Request a change
+description: Something wrong, missing or stale in the kit that you cannot fix yourself.
+labels: [request]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [fix, missing, stale, verify]
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes:
+      label: Skill, issue id or page
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or missing
+      description: Link the store's own page if it disagrees with the kit.
+    validations: { required: true }
+  - type: dropdown
+    id: human
+    attributes:
+      label: Needs a person for
+      options: [nothing, store login, physical device, owner decision, time to double-check]

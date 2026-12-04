@@ -1,0 +1,8 @@
+{
+  "name": "{{name}}",
+  "owner": { "name": "TODO" },
+  "metadata": { "description": "{{title}}: skills, known issues and a release harness." },
+  "plugins": [
+    { "name": "{{name}}", "source": "./plugins/{{name}}", "description": "{{title}}", "version": "0.1.0" }
+  ]
+}

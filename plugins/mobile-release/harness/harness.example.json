@@ -1,0 +1,28 @@
+{
+  "schema": "mrel-harness/1",
+  "platform": "android",
+  "queue": "mobile-release",
+  "steps": {
+    "test": {
+      "stage": "prepare",
+      "cmd": "./gradlew testReleaseUnitTest",
+      "preflight": false
+    },
+    "bundle": {
+      "stage": "prepare",
+      "cmd": "./gradlew bundleRelease",
+      "caveats": ["unused-build-number", "android-target-sdk"]
+    },
+    "upload-internal": {
+      "stage": "test",
+      "cmd": "bundle exec fastlane supply --track internal --aab app/build/outputs/bundle/release/app-release.aab",
+      "caveats": ["android-upload-key"]
+    },
+    "promote-production": {
+      "stage": "release",
+      "irreversible": true,
+      "cmd": "bundle exec fastlane supply --track internal --track_promote_to production --rollout 0.1",
+      "caveats": ["android-managed-publishing", "android-no-rollback"]
+    }
+  }
+}

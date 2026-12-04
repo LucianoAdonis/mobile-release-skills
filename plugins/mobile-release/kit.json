@@ -1,0 +1,23 @@
+{
+  "schema": "mrel-kit/1",
+  "name": "mobile-release",
+  "title": "Mobile Release Kit",
+  "tagline": "Publish iOS and Android apps without relearning the stores every time.",
+  "platforms": ["ios", "android"],
+  "stages": ["prepare", "test", "review", "release"],
+  "staleAfterDays": 180,
+  "repo": "https://github.com/LucianoAdonis/mobile-release-skills",
+  "site": "https://lucianoadonis.github.io/mobile-release-skills/",
+  "queue": "mobile-release",
+  "rules": {
+    "android": {
+      "minTargetSdk": 36,
+      "minTargetSdkFrom": "2026-08-31",
+      "source": "https://support.google.com/googleplay/android-developer/answer/11926878",
+      "checked": "2026-12-04"
+    }
+  },
+  "profileTemplate": "skills/release-profile/templates/RELEASE.md",
+  "harnessTemplate": "harness/harness.example.json",
+  "secretPatterns": ["*.p8", "*.jks", "*.keystore", "keystore.properties", "*service-account*.json", "play-*.json", ".env", "review-contact*.json"]
+}

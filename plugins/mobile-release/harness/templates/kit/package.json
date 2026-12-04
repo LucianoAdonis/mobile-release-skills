@@ -1,0 +1,12 @@
+{
+  "name": "{{name}}",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "mrel": "plugins/{{name}}/harness/mrel.mjs" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "check": "node plugins/{{name}}/harness/mrel.mjs check",
+    "build": "node plugins/{{name}}/harness/mrel.mjs build --out site"
+  }
+}

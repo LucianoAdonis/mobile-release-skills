@@ -1,0 +1,15 @@
+{
+  "name": "mobile-release-skills",
+  "owner": { "name": "LucianoAdonis" },
+  "metadata": {
+    "description": "Reusable skills for publishing iOS and Android apps, so release knowledge lives in one place instead of in each app repo."
+  },
+  "plugins": [
+    {
+      "name": "mobile-release",
+      "source": "./plugins/mobile-release",
+      "description": "iOS App Store and Google Play publishing: signing, store listings, testing tracks, review and release, plus a per-repo release profile.",
+      "version": "0.1.0"
+    }
+  ]
+}

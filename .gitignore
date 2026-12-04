@@ -1,0 +1,12 @@
+node_modules/
+site/
+.DS_Store
+plugins/*/issues/_staging/
+queue/
+# Never commit release secrets
+*.p8
+*.jks
+*.keystore
+keystore.properties
+*service-account*.json
+.env

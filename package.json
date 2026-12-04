@@ -1,0 +1,15 @@
+{
+  "name": "mobile-release-skills",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Skills, known issues and a release harness for publishing iOS and Android apps.",
+  "type": "module",
+  "bin": { "mrel": "plugins/mobile-release/harness/mrel.mjs" },
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node plugins/mobile-release/harness/mrel.mjs check",
+    "build": "node plugins/mobile-release/harness/mrel.mjs build --out site",
+    "serve": "node plugins/mobile-release/harness/mrel.mjs build --out site && python3 -m http.server 8960 -d site"
+  }
+}

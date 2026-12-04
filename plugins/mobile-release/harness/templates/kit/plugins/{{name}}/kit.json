@@ -1,0 +1,13 @@
+{
+  "schema": "mrel-kit/1",
+  "name": "{{name}}",
+  "title": "{{title}}",
+  "tagline": "TODO: one sentence on what this kit helps ship.",
+  "platforms": {{platforms_json}},
+  "stages": ["prepare", "test", "review", "release"],
+  "staleAfterDays": 180,
+  "repo": "",
+  "queue": "{{name}}",
+  "rules": {},
+  "secretPatterns": [".env", "*.pem", "*.p8", "*.jks", "*.keystore"]
+}
