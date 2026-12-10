@@ -1,5 +1,7 @@
 # Mobile Release Kit
 
+Docs site: https://lucianoadonis.github.io/mobile-release-skills/
+
 Publishing knowledge for iOS and Android apps, kept in one place instead of in
 each app repo. It is three things at once:
 
